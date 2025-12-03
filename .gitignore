@@ -1,0 +1,34 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE/editor directories
+.vscode/
+.idea/
+
+# Optional npm cache
+.npm/
+
+# TypeScript incremental build cache
+*.tsbuildinfo
+
+# Coverage reports
+coverage/
+/src/generated/prisma
+/src/config/firebase/firebase-admin-sdk.json
